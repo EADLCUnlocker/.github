@@ -7,7 +7,7 @@ A simple and easy-to-use tool for managing The Sims 4 DLC on Windows through the
 ## 🔗 Latest Release
 
 - **💾 Version:** 2.4.0.6
-- **🔗 Download:** [Latest Releases](#)
+- **🔗 Download:** [Latest Releases](https://github.com/EADLCUnlocker/.github/releases)
 
 ---
 
